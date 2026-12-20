@@ -82,7 +82,7 @@
     
     <!-- Code coverage -->
     <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="17.12.4" />
-    <PackageVersion Include="coverlet.msbuild" Version="6.0.2" />
+    <PackageVersion Include="coverlet.msbuild" Version="6.0.4" />
     <PackageVersion Include="ReportGenerator" Version="5.3.11" />
     
     <!-- Performance benchmarking -->
